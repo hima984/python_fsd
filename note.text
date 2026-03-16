@@ -1,0 +1,7 @@
+const promis =new promis((resolve,reject) =>{
+    if(true){
+        resolve("success message");
+    }else{
+        reject("error message");
+    }
+});
